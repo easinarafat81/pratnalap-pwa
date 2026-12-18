@@ -1,0 +1,24 @@
+{
+  "name": "প্রত্নালাপ",
+  "short_name": "প্রত্নালাপ",
+  "description": "যা লেখা হয়নি, সেই গল্পের আড্ডা — ইতিহাস ও বিজ্ঞানের অজানা অধ্যায়",
+  "id": "https://pratnalap.blogspot.com/",
+  "start_url": "https://pratnalap.blogspot.com/?utm_source=pwa",
+  "scope": "https://pratnalap.blogspot.com/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#E6E9F6",
+  "theme_color": "#231250",
+  "lang": "bn",
+  "dir": "ltr",
+  "categories": ["education", "news"],
+  "icons": [
+    { "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEja0WzS0uVla_udeGnT_QhdOwGwtDv7IiKtj-7pBwYG3QFpCfF_t9XyE5vG6gMKMJQxZus2XGMdBpUP1ZiVbclc2UyB54JO0pGqgEoIDC5IHBHrpsXxdYMRfWapVUUBpSRpOm9Hay-mlMCzkMZVvtwEZf9eh6eM2WikA9FHAXN-OXTeR1IWfxzHKoOw7nY/s192-c/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEja0WzS0uVla_udeGnT_QhdOwGwtDv7IiKtj-7pBwYG3QFpCfF_t9XyE5vG6gMKMJQxZus2XGMdBpUP1ZiVbclc2UyB54JO0pGqgEoIDC5IHBHrpsXxdYMRfWapVUUBpSRpOm9Hay-mlMCzkMZVvtwEZf9eh6eM2WikA9FHAXN-OXTeR1IWfxzHKoOw7nY/s512-c/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEja0WzS0uVla_udeGnT_QhdOwGwtDv7IiKtj-7pBwYG3QFpCfF_t9XyE5vG6gMKMJQxZus2XGMdBpUP1ZiVbclc2UyB54JO0pGqgEoIDC5IHBHrpsXxdYMRfWapVUUBpSRpOm9Hay-mlMCzkMZVvtwEZf9eh6eM2WikA9FHAXN-OXTeR1IWfxzHKoOw7nY/s512-c/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "অনুসন্ধান", "url": "https://pratnalap.blogspot.com/search" },
+    { "name": "সাইটম্যাপ", "url": "https://pratnalap.blogspot.com/p/sitemap.html" }
+  ]
+}
